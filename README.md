@@ -2,7 +2,7 @@
   
   # Hi there, I'm IBRAHIM REFAT 👋
   
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Software+Engineering;Machine+Learning+Enthusiast;Full+Stack+Developer;AI+and+ML+Engineer)
+  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Software+Engineer;Machine+Learning+Enthusiast;Full+Stack+Developer;AI+and+ML+Engineer)
 
 
 </div>
