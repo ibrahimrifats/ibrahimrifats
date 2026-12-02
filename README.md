@@ -15,31 +15,6 @@ I'm a passionate Software Engineering and Machine Learning enthusiast with a fou
 - 🌐 Backend Development
 - 📊 Data Structures & Algorithms
 
-## 🔗 Connect with Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ibrahimrifatcse)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/@RifuRifat1)
-[![Personal Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ibrahim-sage.vercel.app/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ibrahimrifat221)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@rifatinto)
-
-</div>
-
-## 💡 Skills & Technologies
-
-```python
-class SoftwareEngineer:
-    def __init__(self):
-        self.name = "Ibrahim Refat"
-        self.role = "Software Engineer"
-        self.languages = ["Python", "C++", "Java"]
-        self.ml_stack = ["PyTorch", "TensorFlow", "RAG", "LLMs"]
-        self.web_stack = ["Django", "REST APIs", "PostgreSQL"]
-        self.interests = ["AI", "Machine Learning", "Problem Solving"]
-```
-
 ### Tech Stack:
 
 <div align="center">
@@ -58,16 +33,6 @@ class SoftwareEngineer:
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-</div>
-
-## 🏆 Competitive Programming
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/ibrahimrifat221/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/ibrahimrifat221)
-[![LightOJ](https://img.shields.io/badge/LightOJ-2EC866?style=for-the-badge&logo=lightoj&logoColor=white)](http://lightoj.com/user/ibrahimrifatcse)
 
 </div>
 
@@ -90,21 +55,10 @@ class SoftwareEngineer:
 - 👯 Looking to collaborate on open-source ML projects
 - 💬 Ask me about Machine Learning, Django, or Competitive Programming
 
-## 📫 How to Reach Me
-
-<div align="center">
-
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/ibrahimrifat18)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mGE7trpE)
-
-</div>
-
 ---
 
 <div align="center">
   
 ![Profile Views](https://komarev.com/ghpvc/?username=ibrahimrifats&color=blueviolet&style=flat-square)
-
-**Happy Coding! 🚀**
 
 </div>
